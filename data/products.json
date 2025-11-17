@@ -1,0 +1,242 @@
+[
+  {
+    "id": "p1",
+    "name": "Classic Blue Hoodie",
+    "price": 1999,
+    "description": "Cozy cotton hoodie in deep blue. Unisex, comfortable fit.",
+    "image": "/images/products/p1.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p2",
+    "name": "Navy Sneakers",
+    "price": 3499,
+    "description": "Lightweight navy sneakers with cushioned sole for everyday wear.",
+    "image": "/images/products/p2.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p3",
+    "name": "Denim Jacket",
+    "price": 4299,
+    "description": "Classic denim jacket with retro wash and durable stitching.",
+    "image": "/images/products/p3.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p4",
+    "name": "Casual White Tee",
+    "price": 799,
+    "description": "Soft cotton tee, regular fit. A wardrobe staple.",
+    "image": "/images/products/p4.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p5",
+    "name": "Blue Canvas Cap",
+    "price": 499,
+    "description": "Adjustable cap with embroidered logo.",
+    "image": "/images/products/p5.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p6",
+    "name": "Leather Belt",
+    "price": 1299,
+    "description": "Genuine leather belt with brushed metal buckle.",
+    "image": "/images/products/p6.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p7",
+    "name": "Blue Striped Shirt",
+    "price": 1499,
+    "description": "Lightweight striped shirt for casual outings.",
+    "image": "/images/products/p7.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p8",
+    "name": "Running Shorts",
+    "price": 899,
+    "description": "Breathable shorts with quick-dry fabric.",
+    "image": "/images/products/p8.jpg",
+    "category": "Sportswear"
+  },
+  {
+    "id": "p9",
+    "name": "Formal Oxford Shoes",
+    "price": 4999,
+    "description": "Classic formal shoes for office and events.",
+    "image": "/images/products/p9.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p10",
+    "name": "Blue Scarf",
+    "price": 699,
+    "description": "Warm scarf made with soft fabric.",
+    "image": "/images/products/p10.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p11",
+    "name": "Denim Skirt",
+    "price": 1799,
+    "description": "Stylish denim skirt with button front.",
+    "image": "/images/products/p11.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p12",
+    "name": "Casual Loafers",
+    "price": 2599,
+    "description": "Comfortable loafers for everyday wear.",
+    "image": "/images/products/p12.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p13",
+    "name": "Blue Tote Bag",
+    "price": 2199,
+    "description": "Spacious tote for daily essentials.",
+    "image": "/images/products/p13.jpg",
+    "category": "Bags"
+  },
+  {
+    "id": "p14",
+    "name": "Sunglasses",
+    "price": 999,
+    "description": "Polarized sunglasses with UV protection.",
+    "image": "/images/products/p14.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p15",
+    "name": "Blue Sweatpants",
+    "price": 1299,
+    "description": "Comfortable sweatpants with elastic waist.",
+    "image": "/images/products/p15.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p16",
+    "name": "Travel Backpack",
+    "price": 3599,
+    "description": "Durable backpack with multiple compartments.",
+    "image": "/images/products/p16.jpg",
+    "category": "Bags"
+  },
+  {
+    "id": "p17",
+    "name": "Ankle Boots",
+    "price": 3999,
+    "description": "Stylish ankle boots with rugged sole.",
+    "image": "/images/products/p17.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p18",
+    "name": "Blue Polo Shirt",
+    "price": 1199,
+    "description": "Smart casual polo with breathable fabric.",
+    "image": "/images/products/p18.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p19",
+    "name": "Crossbody Bag",
+    "price": 1899,
+    "description": "Minimal crossbody bag for essentials.",
+    "image": "/images/products/p19.jpg",
+    "category": "Bags"
+  },
+  {
+    "id": "p20",
+    "name": "Sports Watch",
+    "price": 2999,
+    "description": "Digital sports watch with water resistance.",
+    "image": "/images/products/p20.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p21",
+    "name": "Blue Hoodie (Zip)",
+    "price": 2199,
+    "description": "Zip-up hoodie with soft inner lining.",
+    "image": "/images/products/p21.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p22",
+    "name": "Canvas Sneakers",
+    "price": 2699,
+    "description": "Everyday canvas sneakers with rubber sole.",
+    "image": "/images/products/p22.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p23",
+    "name": "Formal Shirt",
+    "price": 1899,
+    "description": "Crisp formal shirt for office wear.",
+    "image": "/images/products/p23.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p24",
+    "name": "Weekend Duffel",
+    "price": 3999,
+    "description": "Large duffel bag perfect for weekend trips.",
+    "image": "/images/products/p24.jpg",
+    "category": "Bags"
+  },
+  {
+    "id": "p25",
+    "name": "Blue Beanie",
+    "price": 399,
+    "description": "Warm knitted beanie for cold weather.",
+    "image": "/images/products/p25.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p26",
+    "name": "Slip-on Sneakers",
+    "price": 1999,
+    "description": "Easy slip-on sneakers for quick wear.",
+    "image": "/images/products/p26.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p27",
+    "name": "Linen Shirt",
+    "price": 1499,
+    "description": "Breathable linen shirt for warm days.",
+    "image": "/images/products/p27.jpg",
+    "category": "Apparel"
+  },
+  {
+    "id": "p28",
+    "name": "Travel Organizer",
+    "price": 799,
+    "description": "Compact organizer for your travel essentials.",
+    "image": "/images/products/p28.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": "p29",
+    "name": "Blue Sandals",
+    "price": 999,
+    "description": "Comfortable open-toe sandals for summer.",
+    "image": "/images/products/p29.jpg",
+    "category": "Shoes"
+  },
+  {
+    "id": "p30",
+    "name": "Classic Wristband",
+    "price": 349,
+    "description": "Minimal wristband for everyday wear.",
+    "image": "/images/products/p30.jpg",
+    "category": "Accessories"
+  }
+]

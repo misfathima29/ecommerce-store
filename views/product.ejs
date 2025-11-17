@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><%= title %></title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="container section single-product">
+    <div class="left">
+      <img class="big" src="<%= product.image || '/images/default.jpg' %>" alt="">
+    </div>
+    <div class="right">
+      <h1><%= product.name %></h1>
+      <p class="price">₹ <%= product.price %></p>
+      <p><%= product.description %></p>
+
+      <form method="post" action="/cart/add/<%= product.id %>">
+        <button class="btn" type="submit">Add to cart</button>
+      </form>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

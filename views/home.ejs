@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><%= title %></title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+integrity="sha512-DTOQO9RWCH3ppGqcWaEA1Jv1pLBi4pO8ZpmMQdC5Q6ZT+JwD0RZy6w2hFo6NANBBzT0O1VZ4pI4r4r9o7aF8sg==" 
+crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-inner container">
+
+    <!-- Left Text -->
+    <div class="hero-left">
+      <h2>Shop the Blue Edit</h2>
+      <p>Curated collection of essentials in blue tones — new arrivals today.</p>
+      <a class="cta" href="/products">Discover Now</a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="hero-right">
+      <img 
+        src="/images/Banner/hero-blue.jpg" 
+        alt="Misfathima Blue Collection Banner"
+        class="hero-img"
+        style="border:3px solid white;"
+      />
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- New arrivals -->
+  <section class="container section" id="categories">
+    <h2 class="section-title">New Arrivals</h2>
+    <div class="products-grid">
+      <% featured.forEach(p => { %>
+        <div class="card">
+          <a href="/products/<%= p.id %>">
+            <img src="<%= p.image || '/images/default.jpg' %>" class="thumb" />
+            <h3><%= p.name %></h3>
+            <p class="price">₹ <%= p.price %></p>
+          </a>
+          <form method="post" action="/cart/add/<%= p.id %>">
+            <button type="submit" class="btn">Add to cart</button>
+          </form>
+        </div>
+      <% }) %>
+    </div>
+  </section>
+
+<!-- PROMO SECTION -->
+<section class="promo-section container">
+  <div class="promo-grid">
+
+    <div class="promo-card large">
+      <img src="/images/promo/promo1.jpg" alt="">
+      <div class="promo-text">
+        <h3>Effortless Comfort</h3>
+        <a href="/products" class="promo-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="promo-card">
+      <img src="/images/promo/promo2.jpg" alt="">
+      <div class="promo-text">
+        <h3>Trending Now</h3>
+        <a href="/products" class="promo-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="promo-card small">
+      <img src="/images/promo/promo3.jpg" alt="">
+      <div class="promo-text">
+        <h3>Knit Collection</h3>
+        <a href="/products" class="promo-btn">Shop Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>

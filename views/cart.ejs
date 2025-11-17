@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><%= title %></title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="container section">
+    <h2>Your Cart</h2>
+
+    <% if (!items || items.length === 0) { %>
+      <p>Your cart is empty.</p>
+    <% } else { %>
+      <table class="cart-table">
+        <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th><th></th></tr></thead>
+        <tbody>
+          <% items.forEach(it => { %>
+            <tr>
+              <td><%= it.product.name %></td>
+              <td>₹ <%= it.product.price %></td>
+              <td>
+                <form method="post" action="/cart/update/<%= it.product.id %>">
+                  <input type="number" name="quantity" value="<%= it.quantity %>" min="1">
+                  <button type="submit">Update</button>
+                </form>
+              </td>
+              <td>₹ <%= (it.product.price * it.quantity).toFixed(2) %></td>
+              <td>
+                <form method="post" action="/cart/remove/<%= it.product.id %>">
+                  <button type="submit">Remove</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+
+      <div class="cart-total">Total: ₹ <%= total.toFixed(2) %></div>
+
+      <% if (!currentUser) { %>
+        <p>Please <a href="/auth/login">login</a> or <a href="/auth/register">register</a> to place an order.</p>
+      <% } else { %>
+        <form method="post" action="/orders/create">
+          <label>Shipping address</label><br>
+          <input name="address" required placeholder="Enter address"><br><br>
+          <button type="submit" class="btn">Place order</button>
+        </form>
+      <% } %>
+    <% } %>
+
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3c2632fe-b74b-49ab-9d6a-bbd1c12086bf",
+    "name": "Admin",
+    "email": "admin@misfathima.com",
+    "passwordHash": "$2a$10$UQX6DrDpCK7dcRIis3yxQOTi4K9po5enCULWxcsarPlYfmljdXiQm",
+    "isAdmin": true
+  },
+  {
+    "id": "d55af4ad-a2c1-448a-b129-e3ae6eb3e412",
+    "name": "Misbah fathima",
+    "email": "misbahfathimams@gmail.com",
+    "passwordHash": "$2a$10$18HXSBTHNYN7FJ965Ab5dOICoZJnJuMdqJguC8s4oBENQNJR5XC/i",
+    "isAdmin": false
+  },
+  {
+    "id": "3019f5af-c1ad-40c1-9cd5-f364c4652bfd",
+    "name": "misbah",
+    "email": "mdsalikms4@gmail.com",
+    "passwordHash": "$2a$10$wRbzJXlHyC8cc8quyJ9XieUXNRFB24T3vsvVLSQgQa6Fccl8NpQYu",
+    "isAdmin": false
+  },
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "admin"
+  }
+]

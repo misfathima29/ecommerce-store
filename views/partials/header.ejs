@@ -1,0 +1,69 @@
+<header class="site-header">
+  <nav id="navbar">
+    <div class="nav-wrap">
+
+      <!-- LOGO -->
+      <a href="/" class="brand">MisFathima</a>
+
+      <!-- MOBILE LEFT ICONS -->
+      <div class="mobile-icons">
+        <button id="mobileSearchBtn" class="mobile-only"><i class="ri-search-line"></i></button>
+        <button id="menuBtn" class="mobile-only"><i class="ri-menu-line"></i></button>
+      </div>
+
+      <!-- DESKTOP SEARCH -->
+      <div class="search-form">
+        <input type="text" placeholder="Search..." class="search-input" />
+        <i class="ri-search-line search-icon"></i>
+      </div>
+
+      <!-- DESKTOP NAV -->
+      <div class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="#categories">Products</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+
+      <!-- DESKTOP BUTTONS -->
+      <div class="nav-right">
+        <a href="auth/login" class="btn-white-outline">Login</a>
+        <a href="auth/register" class="btn-white-outline">Register</a>
+        <a href="/cart" class="btn-white-outline"><i class="ri-shopping-cart-2-line"></i></a>
+      </div>
+
+    </div>
+
+    <!-- 🔹 MOBILE SEARCH BAR -->
+    <div id="mobileSearchBar" class="mobile-panel">
+      <input type="text" placeholder="Search..." class="search-input w-full" />
+    </div>
+
+    <!-- 🔹 MOBILE MENU -->
+    <div id="mobileMenu" class="mobile-panel">
+      <a class="mobile-link" href="/">Home</a>
+      <a class="mobile-link" href="#categories">Products</a>
+      <a class="mobile-link" href="#contact">Contact</a>
+      <a class="mobile-link" href="auth/login">Login</a>
+      <a class="mobile-link" href="auth/register">Register</a>
+      <a class="mobile-link" href="/cart">Cart</a>
+    </div>
+
+  </nav>
+</header>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const mobileSearchBtn = document.getElementById("mobileSearchBtn");
+  const mobileSearchBar = document.getElementById("mobileSearchBar");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("show");
+    mobileSearchBar.classList.remove("show");
+  });
+
+  mobileSearchBtn.addEventListener("click", () => {
+    mobileSearchBar.classList.toggle("show");
+    mobileMenu.classList.remove("show");
+  });
+</script>
